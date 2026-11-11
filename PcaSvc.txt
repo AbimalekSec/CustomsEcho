@@ -1,0 +1,388 @@
+Asgard(PCA):::0x73c8000
+Bionic(PCA):::0x364000
+Cheats.cx (PCA):::0xd7000
+Cheats4Pro (PCA):::0x38e000
+Degeo Premium (PCA):::0x9a000
+Degeo Simple (PCA):::0x35e000
+Eulen (PCA):::0x2b78000
+Eulen (PCA):::0x12a5000
+Evolution(PCA):::0x996000
+GGzeraExec(PCA):::0xbb3000
+Mrcheats:::0x67b000
+Gosth(PCA):::0x2e1f000
+ProjectL(PCA):::0x4b000
+ProjectPvP(PCA):::0x6a000
+Purity(PCA):::0x1584000
+RedEngine (PCA):::0x27ed000
+RedEngine (PCA):::0x23df000
+RedEngine (PCA):::0x2162000
+RedEngine (PCA):::0x1f9a000
+Skript(PCA):::N/A
+SoS Menu(PCA):::0xd0a000
+TestoGG(PCA):::0x2e1f000
+TZ Project(PCA):::0x1c9000
+tzx(PCA):::0xf15000
+tzx(PCA):::0xe3a000
+FiveSharp(PCA):::0x29000
+Eulen(PCA):::0x2678000
+CFX Mafia(PCA):::0x845000
+Sicario(PCA):::0x821000
+hxcheat(PCA):::0x5a1000
+Atlantis Bypass(PCA):::0x4c8000
+Genesis Bypass(PCA):::0xca2000
+Tdcheat(PCA):::0x35c2000
+tz(PCA):::0x94a000
+TZCRACK(PCA):::0x94a000
+susano(PCA):::0x559065
+keyser(PCA):::0x8dd000
+flyside(PCA):::0x585000
+Xine(PCA):::0x164000
+Macho(PCA):::0x5f23000
+Xenon(PCA):::0xe69000
+HX(PCA):::0x5a1000
+getality(PCA):::0x9c2000
+stopped external(PCA):::0x46c000
+kronos(PCA):::0x863000
+luckyware(PCA):::0xced000
+uranium(PCA):::0x2cf8000
+ninghtware(PCA):::0x18f1000
+KEYSER:::0x1797000
+KEYSER:::!2025/04/23:23:50:33!
+szophook(PCA):::0x346000
+ciapak(PCA):::0x1074000
+hammafia(PCA):::0x202b000
+fivemfix(PCA):::0x3c8000
+celestial(PCA):::0x3449000
+melancholy(PCA):::0x4487000
+Bypass fun:::0x58ba6c
+ovproject(PCA):::0x18f000
+cfxmafia(PCA):::0x845000
+sicario(PCA):::0x81f000
+TZX:::0xf19000
+TZX:::!2025/03/15:14:38:02!
+IObit Unlocker Detected(PCA):::0x2dc000
+bebetter:::0x1778000
+bebetter:::!2025/05/04:03:05:56!
+Cutie External:::0xc70000
+Cutie External:::2022/12/22:04:47:34
+Skript (PCA):::0xba2000
+Skript (PCA):::0x18f5000
+Skript (PCA):::0xbfd000
+Skript (PCA):::0x1437000
+Skript (PCA):::0x89b000
+Skript (PCA):::0x832000
+Skript (PCA):::0x86e000
+cdn.gosth.ltd/launcher.exe:::0x710000
+cdn.gosth.ltd/launcher.exe:::0x725800
+Clebin Gosth:::0x4bca000
+Clebin Gosth:::0x4bca6150
+gosth.gg:::0x4bca0000
+gosth.gg:::0x4bca7290
+gosth.gg/dashboard:::0x555c7000
+gosth.gg/dashboard:::0x555cc5a0
+C$Discord Starsl Acess [ Navegador ]$WarningilesC$Clebin Gosth Visualizado [ Navegador ]$WarningC$Gosth Visualizado [ Navegador ]$Warning:::0xc000000000
+C$Discord Starsl Acess [ Navegador ]$WarningilesC$Clebin Gosth Visualizado [ Navegador ]$WarningC$Gosth Visualizado [ Navegador ]$Warning:::0xc00002ef30
+C$Gosth Client Site [ Navegador ]$Severe:::0xc00002fd40
+C$Gosth Downloaded [ Navegador ]$Warning:::0xc00002fe60
+?C$Discord Gosth Bypass Acessado [ Navegador ]$Warning:::0xc00003177f
+?C$Possibilidade Clean DM Gosth [ Navegador ]$Warning:::0xc000031b7f
+skript.gg:::0x4bca0000
+skript.gg:::skript.gg
+skript.gg:::0x552e2000
+skript.gg:::0x554f7230
+skript.gg:::0x554fb240
+skript.gg:::0x554ffaf0
+skript.gg:::0x55503260
+skript.gg:::0x55507b10
+skript.gg:::0x5550bb20
+skript.gg:::0x5550f290
+skript.gg:::0x555132a0
+skript.gg:::0x555172b0
+skript.gg:::0x5551bb60
+skript.gg:::0x5551fb70
+skript.gg:::0x55523b80
+skript.gg:::0x555dd800
+stoppedbypass:::0x710000
+stoppedbypass:::0x4bca0000
+stoppedbypass:::0x4bcadcc0
+stoppedbypass:::0x4bcade80
+stoppedbypass:::0x4bed5750
+stoppedbypass:::0x4bed5db0
+stoppedbypass:::0x4bf7f000
+stoppedbypass:::0x4c025000
+stoppedbypass:::0x5520e000
+stoppedbypass:::0x55258000
+stoppedbypass:::0x555c7000
+Osf Mount:::0x587000
+Osf Mount:::2022/06/06:18:18:27
+Degeo:::2022/01/04:02:23:48
+Degeo:::2022/11/11:14:32:22
+Degeo:::2022/11/11:14:35:47
+Degeo:::2022/11/18:15:43:03
+Degeo Cracked:::2022/11/12:05:40:31
+Redengine:::2022/09/01:17:11:11
+RedEngine:::2022/12/16:18:48:46
+RedEngine:::2023/01/10:22:47:54
+RedEngine:::2023/02/23:14:13:33
+Red Engine:::2023/01/04:11:05:52
+ProjectLoader Em Uso:::2023/02/22:15:15:16
+RedEngine (DPS):::2023/02/23:14:13:33
+Red Engine FiveM Cheat:::2022/01/27:06:14:36!7d9921!
+Anti-SS Tool:::2071/10/20:08:43:47!0!
+Cutie:::2022/12/28:05:13:36
+CCleaner:::2023/02/08:10:19:21
+ProjectYX Free:::2022/08/07:12:40:54
+ProjectYX ScriptHook:::2022/10/23:11:46:08
+Project Loader:::2022/09/10:01:10
+ProjectLoader:::2022/11/11:16:36:49
+ProjectLoader:::2022/12/28:01:38:18
+Asgard:::2021/03/16:07:19:45
+Gosth Inject!:::!2023/01/22:01:40:53!0!
+Gosth Build Found:::!2023/01/22:01:40:53!
+Gosth Build Found:::0xb9d000
+Eventvwr Clear threads:::!2022/12/14:01:42:45!
+Cuutie Detected:::2023/01/31:03:48:41
+Undetect Bypass:::!2023/02/11:23:24:31!a3dd2d!
+Gosth2:::!2023/01/22:01:40:53!
+Gosth3:::2023/01/22:01:40:53
+Gosth4:::2022/12/27:20:32:17
+Gosth5:::2022/12/02:12:40:49
+Gosth6:::2022/11/22:00:56:50
+Gosth7:::2022/11/15:18:04:20
+Gosth8:::2022/10/28:01:28:36
+xine:::!2023/03/11:14:46:52!
+xine:::0x164000
+space solution:::!2025/05/20:18:30:20!
+space solution:::0x17fc000
+STOPPED EXTERNAL:::2041/11/25:10:24:57
+STOPPED EXTERNAL:::0x46c000
+TJ PROJECT:::!2025/01/14:11:41:43!
+Gosth:::!2023/01/22:01:40:53!
+Gosth:::2023/01/22:01:40:53
+Gosth:::2022/12/27:20:32:17
+Gosth:::2022/12/02:12:40:49
+Gosth:::2022/11/22:00:56:50
+Gosth:::2022/11/15:18:04:20
+Gosth:::2022/10/28:01:28:36
+Gosth:::0xb9d000
+Gosth:::0x1baf000
+Gosth:::0x1437000
+Gosth:::0x1ae4000
+Gosth:::0x1be6000
+Gosth:::0x1be4800
+Gosth:::0x1ad8000
+Stopped Bypass [ Executado ]:::0x26e000
+EZ BYPASS:::0x2dc000
+GOSTH:::0x1437000
+Susano.re:::0xce9000
+Susano:::0x18dd000
+5mfix.exe (skirpt):::0xbfd000
+SUSANO Injected:::0x18dd000
+HWID Susano:::0xf72000
+Gosth Injected:::0x1ada000
+Gosth Inject:::0x1821000
+Red Engine in Pca:::0x2538000
+ProjectCheats Trace[0x4b000]:::0x4b000
+Lsass Cleaner Detected:::0x4d4000
+Degeo [ Premium ]:::0x9a000
+Degeo Simple:::0x35e000
+Project [ Indexing ]:::Component.dll
+Injecting privado:::0x198000
+A-r Load:::0x72da000
+Possivel Susano Loading att:::0xf72000
+Possivel sicario cheats Inject:::0x821000
+Project Traces Confirmer SX:::0x6a000
+Generic Cheat [ Red Engine ]:::0x24f4000
+Gosth Detected [0x1fff000]:::0x1fff000
+Windows Desativado [ Pcasvc ]:::dControl.exe
+Gosth [0x2e1f000]:::0x2e1f000
+Red Engine Pca:::0x25df000
+gosth in pca:::0x2e1f000
+Gosth In PCA:::0x2e1f000
+FiveSharp Cheat:::FS Update.exe
+Gosth Private Log Inject In Process Https:::131.196.198.0-24.bbhost.com.br
+Testo.gg PCA:::0x11f4000
+HX Cheats PCA:::0x5a1000
+Tzx Interno Pca:::0x2a62000
+HX Cheats Pca:::0x9fe000
+Z6 encontrado:::0x1782000
+Trem Bypass Confirmed:::0xd19000
+Device Ware Pca:::0x1ed000
+Degeo Pca:::0x8e000
+PlayBoy Cheats Confirmed:::0xecd000
+Ventiq PCA:::0x1148000
+Void Menu Pca:::0x3ba000
+Stopped Cheats 100%:::0x2db0000
+Hydragg found in PcaSvc:::0x1c67000
+Majestic Pca:::0x174c000
+Eternity Pca 1:::Eternity.exe
+Eternity Pca 2:::ity\Eternity.exe
+TZ PROJECT:::0x944000
+NeverPure Bypass:::0x55252000
+NeverPure Bypass:::0x55341000
+NeverPure Bypass:::0x55387000
+NeverPure Bypass:::0x553b6000
+NeverPure Bypass:::0x55413000
+NeverPure Bypass:::0x555c7000
+NeverPure Bypass:::0x5b540000
+NeverPure Bypass:::0x5b597000
+NeverPure Bypass:::0x5b871000
+stoppedbypass.com:::0x55252000
+stoppedbypass.com:::0x55258000
+stoppedbypass.com:::0x552e2000
+stoppedbypass.com:::0x55341000
+stoppedbypass.com:::0x55387000
+stoppedbypass.com:::0x553b6000
+stoppedbypass.com:::0x553e0000
+stoppedbypass.com:::0x55413000
+stoppedbypass.com:::0x555c7000
+stoppedbypass.com:::0x5b597000
+stoppedbypass.com:::0x5b871000
+Tracks of Bypass:::0x55252000
+Tracks of Bypass:::0x55341000
+Tracks of Bypass:::0x55387000
+Tracks of Bypass:::0x553b6000
+Tracks of Bypass:::0x55413000
+Tracks of Bypass:::0x555c7000
+Tracks of Bypass:::0x5b597000
+Tracks of Bypass:::0x5b871000
+Ticket - Stopped Bypass#8391:::0x55258000
+Ticket - Stopped Bypass#8391:::0x553e0000
+Ticket - Stopped Bypass#8391:::0x5577d000
+Ticket - Stopped Bypass#8391:::0x5b597000
+Ticket - Stopped Bypass#8391:::0x5b78b000
+Ticket - Stopped Bypass#8391:::0x5b8d4000
+Bypass_Ghost_Cleaner.bat:::0x55258000
+Bypass_Ghost_Cleaner.bat:::0x553e0000
+Bypass_Ghost_Cleaner.bat:::0x55642000
+Bypass_Ghost_Cleaner.bat:::0x5577d000
+Bypass_Ghost_Cleaner.bat:::0x5b540000
+Bypass_Ghost_Cleaner.bat:::0x5b597000
+stopped-bypass:::0x55258000
+stopped-bypass:::0x552e2000
+stopped-bypass:::0x553e0000
+AJs+s-win-core-interlocked-l1-1-0.dlldll.dllr:::0x55312000
+y":::0x553b6000
+"C:\Users\gomes\AppData\Local\DiscordCanary\app-1.0.431\DiscordCanary.exe":::0x553b6000
+A callback has requested to bypass native code.:::0x55413000
+spotibypass:::0x55413000
+spotibypass:::0x555c7000
+SecretXBypass:::0x55413000
+Monesy Bypass:::0x55413000
+stopped bypass:::0x55413000
+discord.gg/stopped-bypass:::0x55642000
+discord.gg/stopped-bypass:::0x5b597000
+discord.gg/stoppedbypass:::0x55642000
+discord.gg/stoppedbypass:::0x5577d000
+discord.gg/stoppedbypass:::0x5b540000
+stoppedbypass.com/dashboard:::0x55642000
+stoppedbypass.com/dashboard:::0x5b540000
+stoppedbypass.com/dashboard:::0x5b78b000
+stoppedbypass.com/dashboard:::0x5b8d4000
+C$Evading Bypass Discord [ Navegador ]$Warning:::0xc000000000
+C$Xiters Web Site acessado [ Navegador ]$WarningC$Xiters Discord acessado [ Navegador ]$WarningsC$Stopped Bypass Ticket [ Navegador ]$Warning:::0xc000000000
+C$Spoti Bypass Visualizado [ Navegador ]$WarningC$Magnatta Menu [ Navegador ]$Warning:::0xc000000000
+C$Monesy Bypass [ Navegador ]$Warning:::0xc000000000
+C$Invite Monesy Bypass [ Navegador ]$Warning:::0xc000000000
+C$Track Bypass Discord Acess$Warningf:::0xc000000000
+www.youtube.com/channel/UCmP5DCWtUnuFIUTt3u3N65wC$Wexize Bypass Discord Acess$Warning:::0xc000000000
+C$NeverPure Bypass Acessado$Warning:::0xc000000000
+C$Stopped Community Bot Acessado$Warningon FilesC$Degeo Labs Bot Acessado$Warninges\Common FilesC$Skull Bypass Bot Acessado$Warning:::0xc000000000
+C$Monesy Bypass Bot Acessado$Warning:::0xc000000000
+C$Track Of Bypass [ Cliente ]$Warning:::0xc000000000
+C$Graveyard Bypass Discord$Warning:::0xc000000000
+C$PlugBypass Site Acessado$Warning:::0xc000000000
+C$Discord Plug Bypass Acessado [ Discord ]$Warning:::0xc000000000
+C$Discord Monesy Bypass Acessado [ Discord ]$Warning:::0xc000000000
+C$Track of Bypass Visualizado [ Discord ]$Warning:::0xc000000000
+C$NeverPure Bypass Discord Acess [ Discord ]$Warning:::0xc000000000
+C$Stopped Bypass Ticket [ Navegador ]$Warning:::0xc000000000
+C$Stopped Bypass acessado [ Navegador ]$Warning:::0xc000000000
+C$Xrc Bypass acessado [ Navegador ]$Warning:::0xc000000000
+C$Stopped Bypass Web Site [ Navegador ]$Warning:::0xc000000000
+C$Bot Monesy Bypass Acess [ Navegador ]$Warning:::0xc000000000
+C$Bot Plug Bypass Acess [ Navegador ]$Warning:::0xc000000000
+\Users\gomes\AppData\Local\FiveM\FiveM.app\logs\com.FXHOME.HitFilm.BleachBypass.png:::0xc001400000
+\Users\gomes\AppData\Local\FiveM\FiveM.app\logs\com.FXHOME.HitFilm.BleachBypass.png:::0xc001c00000
+com.FXHOME.HitFilm.BleachBypass.png:::0xc001c00000
+com.FXHOME.HitFilm.BleachBypass.png:::0xc002400000
+BleachBypass.hfpl:::0xc002400000
+BleachBypass.hfpl:::0xc002
+www.tiktok.com/@susanodotre:::0x710000
+www.tiktok.com/@susanodotre:::0x4bf7f000
+www.tiktok.com/@susanodotre:::0x5520e000
+www.tiktok.com/@susanodotre:::0x55258000
+www.tiktok.com/@susanodotre:::0x553e0000
+www.tiktok.com/@susanodotre:::0x55642000
+www.tiktok.com/@susanodotre:::0x5577d000
+www.tiktok.com/@susanodotre:::0x5b597000
+www.tiktok.com/@susanodotre:::0x5b78b000
+www.tiktok.com/@susanodotre:::0x5b8d4000
+susano.re:::0x4bca0000
+susano.re:::0x4c025000
+susano.re:::0x55312000
+susano.re:::0x55413000
+susano.re:::0x555c7000
+SusanoRE:::0x4bca0000
+SusanoRE:::0x55413000
+t.me/susanore:::0x4bca0000
+t.me/susanore:::0x55413000
+susano:::0x4bca0000
+susano:::0x555c7000
+discord.gg/susano:::0x55252000
+discord.gg/susano:::0x55341000
+discord.gg/susano:::0x55387000
+discord.gg/susano:::0x553b6000
+discord.gg/susano:::0x55413000
+discord.gg/susano:::0x555c7000
+discord.gg/susano:::0x5b597000
+discord.gg/susano:::0x5b871000
+C$SusanoRE Visualizado [ Navegador ]$Warning:::0xc000000000
+Gosth (PCA):::0xb9d000
+Gosth (PCA):::0xbdf000
+Gosth (PCA):::0x1ae4000
+Gosth (PCA):::0x1ae1000
+FuckEventVwr (PCA):::0x29000
+Cuutie Detected (PCA):::0xd58000
+Monster Menu (PCA):::0x126000
+Red Engine (PCA):::0x1ff3000
+Lunacy (PCA):::0xa64000
+MacroMov (PCA):::0x86000
+Degeo Cracked (PCA):::0xc57000
+Eulen Cracked (PCA):::0x5e7000
+Purity (PCA):::0x33f000
+Macro A-D (PCA):::0x135000
+Asgard (PCA):::0x73c8000
+Asgard (PCA):::0x735e000
+Caveira Bypass (PCA):::0x54000
+Degeo (PCA):::0x35e000
+Degeo (PCA):::0x369000
+Degeo (PCA):::0xdb9000
+Degeo (PCA):::0x9a000
+ProjectLoader (PCA):::0x1081000
+ProjectLoader (PCA):::0x1051000
+Katana (PCA):::0x9f0000
+Stringless (PCA):::0x49a000
+Asgard New (PCA):::0x73bd000
+Astaroth Bypass (PCA):::0x60000
+ProjectYX ScriptHook (PCA):::0xb000
+ProjectYX Free (PCA):::0xc04000
+Stopped Bypass (PCA):::0x26e000
+Stopped Bypass (PCA):::0x288000
+Monesy Bypass (PCA):::0xc76000
+Ez Bypass (PCA):::0x2dc000
+Bypass (PCA):::0xf2000
+Bypass (PCA):::0x65000
+Bypass (PCA):::0x2f84000
+CutieHook (PCA):::0x1192000
+Bypass Spectre (PCA):::0x5be000
+Bypass Detected (PCA):::0x67000
+bypass Detected (PCA):::0x6d000
+bypass Detected (PCA):::0xc4000
+Bypass PVD do pedrin (PCA):::0xd000
+SecretX Bypass (PCA):::0x59000
+Fivem Executado(PCA):::0x510000
+Spectre Bypass (PCA):::0x2aa000
+Stopped Bypass(PCA):::0x2b4000
+Stopped Bypass(PCA):::0x280000
+Possivel degeo(PCA):::0xdb9000

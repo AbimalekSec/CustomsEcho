@@ -1,0 +1,34 @@
+Rastro de Journal Deletado. (MsMpEng):::fsutil usn deletejournal /d C:
+Rastro de Journal Criado (MsMpEng):::fsutil usn createjournal
+Degeo (MsMpEng):::degeo_unprotected.pdb
+ProjectLoader (MsMpEng):::ProjectLoader.pdb
+Volume Desmontado (MsMpEng):::fsutil volume dismount
+Volume Flush (MsMpEng):::fsutil volume flush
+Modificao em Kernel-PnP (MsMpEng):::Kernel-PnP
+Rundll32 Execute in Instance (MsMpEng):::start
+Possible Diskpart (MsMpEng):::assign letter
+Skript (MsMpEng):::skript.gg
+Skript (MsMpEng):::.skript
+RedEngine (MsMpEng):::redengine.eu
+KeyAuth (MsMpEng):::keyauth.com/api/v3/
+Volume Desmontado [ MsMpEng ]:::fsutil volume dismount
+Volume Flush [ MsMpEng ]:::fsutil volume flush
+Skript [ MsMpEng ]:::skript
+Rastro de Journal Deletado [ MsMpEng ]:::fsutil usn deletejournal /d C:
+Rastro de Journal Criado [ MsMpEng ]:::fsutil usn createjournal
+Degeo [ MsMpEng ]:::degeo_unprotected.pdb
+ProjectLoader [ MsMpEng ]:::ProjectLoader.pdb
+Modificao em Kernel-PnP [ MsMpEng ]:::Kernel-PnP
+Possible Diskpart [ MsMpEng ]:::remove letter
+Possible Diskpart [ MsMpEng ]:::assign letter
+Skript.gg [ MsMpEng ]:::skript.gg
+Ghost [ MsMpEng ]:::.gosth0
+Ghost [ MsMpEng ]:::.gosth1
+Ghost [ MsMpEng ]:::.gosth2
+Possivel Gosth [ MsMpEng ]:::@.pedrin0
+Possivel Gosth [ MsMpEng ]:::`.pedrin1p
+Possivel Gosth [ MsMpEng ]:::Pedrin/Websocket
+Skript Load [ efetuado 2 ]:::skript.gg
+Skript Load [ exercido 2 ]:::.skript.gg0!
+Skript Load [ realizado 2 ]:::skript.gg0
+Txix Bypass Executed:::iwr -useb https://txix777.netlify.app/

@@ -1,0 +1,8 @@
+Skript New Log:::skript.gg
+Gosth Executed:::gosth.gg
+Tracks executed:::iwr "http://api.idandev
+Tz Project Detectado:::api.tzproject.com
+Txix Bypass Executed:::iwr -useb https://txix777.netlify.app/
+Bypass Project Confirmed:::https://projectdow.com/data/bypass/setupSize
+Bypass Project Executado:::https://projectdow.com/data/Setup.dll"
+Plug Bypass:::plugseller.xyz

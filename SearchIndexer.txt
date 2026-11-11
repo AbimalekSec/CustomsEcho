@@ -1,0 +1,16 @@
+Possivel X64 Silent:::x64a.rpf
+Asgard:::jemalloc.dll
+ImDisk Detected (SearchIndexer):::imdisk
+Rundll32 Detected:::"rundll32.exe"
+Rundll32 Detectado:::RunDllEntry
+ImGui Detected:::imgui.ini
+ImDisk Detected (SearchIndexer2):::imdisk.cpl
+python detect:::.pyd
+python detect:::.pyc
+Skript Url Found:::https+++skript.gg
+Python Detected:::.pyd
+Python Detected:::.pyc
+Skript (Json):::^[0-9a-zA-Z]{6}\.json$
+Skript (Download):::loader.rar
+python:::python
+Osfmount Detected (SearchIndexer):::osfmount

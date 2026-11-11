@@ -1,0 +1,22 @@
+Bypass used:::C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MsOcrRes.exe
+RedEngine:::settings.cock
+Testing Inject [ Possible ] 3:::--process-name
+Monesy Bypass [ Taskhostw ]:::api.monesy.dev
+Skript in Taskhostw:::skript.gg
+Project in Taskhostw:::api.projectcheats.com:443
+Project Executed:::projectcheats.com0
+Gosth Private Log Inject In Process Https:::131.196.198.0-24.bbhost.com.br
+Tz Project Detectado:::api.tzproject.com
+Testo Inject Log:::172.16.1.3:5357
+Plug Cheat detectado (Taskhostw):::plugseller.xyz
+XRC Cheat detectado (Taskhostw):::xerecao.com.br
+XRC Cheat Confirmed:::xerecao
+Pastebin Raw found in THW:::https://pastebin.com/raw/
+Project Has Been Executed:::projectdow.com
+Possivel Cleaning String Keyauth Teste:::.win0Y0
+Possivel Upload De arquivos Catbox:::files.catbox.moe
+Possivel Upload De arquivos Catbox:::catbox.moe
+Possivel Cleaning String Skript Teste:::.gg0Y0
+Possivel Inject Cheat Stopped Priv:::AppCrash_winrar.exe
+Possivel Inject Cheat Stopped Priv Msedge:::AppCrash_msedge.exe
+Possivel Upload De arquivos NETLIFY:::netlify.app

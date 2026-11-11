@@ -1,0 +1,40 @@
+Veracrypt Bypass(SYSMAIN):::VeraCryptVolume
+Gosth(SYSMAIN):::raztls.dll
+Gosth(SYSMAIN):::adhesive.dll
+Skript(SYSMAIN):::SKRIPT.gg
+Asgard SelfDestruct(SYSMAIN):::Self Destruct
+POSSIVEL RESTART DE PROCESSO(SYSMAIN):::\??\c:\windows\prefetch\net.exe-*.pf
+POSSIVEL RESTART DE PROCESSO(SYSMAIN):::\??\c:\windows\prefetch\sc.exe-*.pf
+Modificacao no journal(SYSMAIN):::FSUTIL.EXE-
+Regedit del/add in instace!(SYSMAIN):::\??\C:\Windows\Prefetch\REG.EXE-*.pf
+Desktop.ini Execute found in pf(SYSMAIN):::\??\C:\Windows\Prefetch\DESKTOP.INI-*.pf
+Possivel Modificacao no Fsutil.exe(SYSMAIN):::\??\C:\Windows\Prefetch\fsutil.exe-*.pf
+Skript:::SKRIPT.gg
+Possivel Modificacao no Fsutil.exe:::\??\C:\Windows\Prefetch\fsutil.exe-*.pf
+Possivel Modificacao no Fsutil.exe:::\??\C:\Windows\prefetch\FSUTIL.EXE
+POSSIVEL RESTART DE PROCESSO:::??\c:\windows\prefetch\net.exe-.pf
+POSSIVEL RESTART DE PROCESSO:::??\c:\windows\prefetch\sc.exe-.pf
+Restart Process:::??\c:\windows\prefetch\net.exe-.pf
+Restart Process:::??\c:\windows\prefetch\sc.exe-.pf
+Bypass [ Generic Atempp ]:::\\DEVICE\\HARDDISKVOLUME3\\WINDOWS\\SYSTEM32\\CMD.EXE
+Gosth [ Crashing ] 06:::AppCrash_notepad.exe
+Curl [ Recente ]:::\DEVICE\HARDDISKVOLUME3\WINDOWS\SYSTEM32\CURL.EXE
+fivem-premium.dll [ Loading ]:::fivem-premium.dll
+Possibilidade Bypass [ Fsutil ]:::\DEVICE\HARDDISKVOLUME2\WINDOWS\SYSTEM32\FSUTIL.EXE
+Notepad Dmp:::notepad\.exe\d{4,5}\.dmp
+Curl [ Prefetch ]:::\??\C:\Windows\prefetch\CURL.EXE
+Track Of Bypass [ Injetado ]:::\DEVICE\HARDDISKVOLUME3\WINDOWS\MICROSOFT.NET\FRAMEWORK64\V4.0.30319\COMSVCCONFIIG.EXE
+Fsutil [ Recem Utilizado ]:::\DEVICE\HARDDISKVOLUME3\WINDOWS\SYSTEM32\FSUTIL.EXE
+Monesy Bypass [SR]:::SnippingTool.dll
+Monesy Bypass [DLL]:::calc.dll
+Monesy Bypass [D01]:::mspaint.dll
+Monesy Bypass [D02R]:::dvdplay.dll
+Powershell Possivelmente Suspeito:::POWERSHELL.EXE
+Powershell [ Prefetch ]:::\??\C:\Windows\prefetch\POWERSHELL.EXE
+Powershell [ Suspect ]:::HARDDISKVOLUME3\\WINDOWS\\SYSTEM32\\WINDOWSPOWERSHELL\\V1.0\\POWERSHELL.EXE
+Suspect:::\??\C:\Windows\prefetch\DISKPART.EXE
+Stopped Bypass [ Tool ]:::toolswindows.exe
+Susano Cheat:::C:\Windows\System32\frahu.dll
+Possivel Bypass Recem Utilizado:::AppCrash_rundll32.exe
+Gosth Private Log Inject In Process Https:::131.196.198.0-24.bbhost.com.br
+Tz Project Detectado:::TZ.zip

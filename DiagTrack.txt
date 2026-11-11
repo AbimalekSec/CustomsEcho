@@ -1,0 +1,65 @@
+Stopped  [ Method Inject ] [ DIAGTRACK ]:::\device\harddiskvolume3\program files\teamspeak 3 client\package_inst.exe
+Stopped Bypass [ Testing ][ DIAGTRACK ]:::TeamSpeak 3 Client
+Rastro de Journal Deletado [ DIAGTRACK ].:::fsutil usn deletejournal /d C:
+Rastro de Journal Criado[ DIAGTRACK ]:::fsutil usn createjournal
+Degeo[ DIAGTRACK ]:::degeo_unprotected.pdb
+ProjectLoader [ DIAGTRACK ]:::ProjectLoader.pdb
+Volume Desmontado[ DIAGTRACK ]:::fsutil volume dismount
+Volume Flush[ DIAGTRACK ]:::fsutil volume flush
+Rundll32 Execute in Instance![ DIAGTRACK ]:::start "" "%windir%\System32\rundll32.exe"
+LocalHost Inject[ DIAGTRACK ]:::wsl.localhost
+Fsutil Recem Utilizado[ DIAGTRACK ]:::c:\windows\system32\fsutil.exe
+Fsutil Recem Utilizado[ DIAGTRACK ]:::\device\harddiskvolume3\windows\system32\fsutil.exe
+Possible Diskpart[ DIAGTRACK ]:::remove letter
+Possible Diskpart[ DIAGTRACK ]:::assign letter
+Gosth [ Crashing ] 04[ DIAGTRACK ]:::AppCrash_notepad.exe
+fivem-premium.dll [ DIAGTRACK ]:::fivem-premium.dll
+Red Engine Diagtrack[ DIAGTRACK ]:::2023/10/13:22:21:17!EAE708!
+Bypass De Pobre[ DIAGTRACK ]:::2019/07/30:08:52:45!0!vrau.exe
+Notepad Dmp[ DIAGTRACK ]:::notepad.exe\d{4,5}.dmp
+Track Of Bypass [ Load ][ DIAGTRACK ]:::\device\harddiskvolume3\windows\microsoft.net\framework64\v4.0.30319\comsvcconfiig.exe
+Gosth in DIAGTRACK[ DIAGTRACK ]:::gosth.gg
+Delete Journal[ DIAGTRACK ]:::fsutil  usn deletejournal
+ProjectCheat Detected[ DIAGTRACK ]:::2023/06/02:16:00:18
+Possivel Bypass Rstrui [Diagtrack]:::\device\harddiskvolume3\windows\system32\rstrui.exe
+Possivel Bypass Rstrui 2 [Diagtrack]:::"c:\windows\system32\rstrui.exe"
+Gosth Load[ DIAGTRACK ]:::2023/12/12:04:24:46
+Monesy Bypass [SR] [ DIAGTRACK ]:::SnippingTool.dll
+Monesy Bypass [DLL][ DIAGTRACK ]:::calc.dll
+Monesy Bypass [D01][ DIAGTRACK ]:::mspaint.dll
+Monesy Bypass [D02R][ DIAGTRACK ]:::dvdplay.dll
+Eulen Detect[ DIAGTRACK ]:::2023/08/24:20:07:46
+Rastro de Journal Deletado.:::fsutil usn deletejournal /d C:
+Rastro de Journal Criado:::fsutil usn createjournal
+Degeo:::degeo_unprotected.pdb
+ProjectLoader [ PDB ]:::ProjectLoader.pdb
+Volume Desmontado:::fsutil volume dismount
+Volume Flush:::fsutil volume flush
+Fsutil Recem Utilizado:::c:\windows\system32\fsutil.exe
+Fsutil Recem Utilizado:::\device\harddiskvolume3\windows\system32\fsutil.exe
+fivem-premium.dll [ Loading ]:::fivem-premium.dll
+Red Engine Diagtrack:::2023/10/13:22:21:17!EAE708!
+Notepad Dmp:::notepad.exe\d{4,5}.dmp
+Track Of Bypass [ Load ]:::\device\harddiskvolume3\windows\microsoft.net\framework64\v4.0.30319\comsvcconfiig.exe
+Gosth in DIAGTRACK:::gosth.gg
+Delete Journal:::fsutil  usn deletejournal
+ProjectCheat Detected:::2023/06/02:16:00:18
+Gosth Load:::2023/12/12:04:24:46
+Monesy Bypass [SR]:::SnippingTool.dll
+Monesy Bypass [DLL]:::calc.dll
+Monesy Bypass [D01]:::mspaint.dll
+Monesy Bypass [D02R]:::dvdplay.dll
+Suspect PC:::\\device\\harddiskvolume3\\windows\\system32\\taskkill.exe
+Explorer [ Reiniciado ]:::taskkill  /f /im explorer.exe
+Explorer [ Reiniciado ]:::taskkill /f /im explorer.exe
+Possivel Modificacao em disco:::\device\harddiskvolume3\windows\system32\diskpart.exe
+Regedit Deletada:::reg delete
+Gosth Loading in Memory:::2023/12/13:20:14:01
+Gosth [ Load ]:::gosth.gg
+USN Journal Cleaned:::futil usn deletejournal /d c:
+USN Journal Trace Created:::fsutil usn createjournal m=1000
+Stopped Bypass [ Tool ]:::toolswindows.exe
+Degeo Executado:::2023/08/29:21:42:34
+Gosth Private Log Inject In Process Https:::131.196.198.0-24.bbhost.com.br
+Tz Project Detectado:::TZ.zip
+Eternity Diagtrack:::!!!!Eternity.exe!2024/02/27:03:16:16!0!

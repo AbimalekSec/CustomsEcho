@@ -1,0 +1,151 @@
+RedEngine (DNS):::wsauth.redengine.eu
+TZ PROJECT:::api.tzproject.com/tzproject.com
+Monster (DNS):::monstermenu.cc
+space solution:::richnigga.pl/api.ipify.org
+space solution:::richnigga.pl
+bypass fun:::129.151.225.3:26179
+CutieHook Inject!:::shey.tech
+KEYSER:::api.keyser-lts.com/keyser-lts.com
+KEYSER:::keyser-lts.com
+TZX:::api.tzproject.com
+TZX:::tzproject.com/api.tzproject.com
+Susano DNS:::susano.re
+bebetter:::bebetter-fivem.space
+Keyauth (Dns):::keyauth.win
+Monesy Bypass priv(DNS):::api.kanzake.gay
+RedEngine(DNS):::auth.redengine.eu
+TZ Project(DNS):::api.tzproject.com
+skrip(DNS):::vps-32704700.vps.ovh.ca
+monesy(DNS):::api.monesy.dev
+tracks(DNS):::api.idandev.xyz
+Project(DNS):::api.projectcheats.com
+tzx(DNS):::api.tzproject.com
+susano(DNS):::susano.re
+macho(DNS):::machocheats.com
+Xenon(DNS):::xenon-solution.xyz
+HX(DNS):::api.hxsoftwares.com/hxsoftwares
+Gosth Detected [ DnsCache ]:::cdn.gosth.ltd
+Gosth Detected [ DnsCache ]:::gosth.gg
+Gosth Detected [ DnsCache ]:::ovh-01.pedrin.cc
+Gosth Detected [ DnsCache ]:::h-01.pedrin.ovcc
+Skript Detected [ DnsCache ]:::skript.gg
+Keyauth Detected [ DnsCache ]:::keyauth.win
+Project Detected [ DnsCache ]:::projectcheats.com
+Project Detected [ DnsCache ]:::projectcheats
+Project Api Detectado [ DnsCache ]:::api.projectcheats.com
+Degeo [ DnsCache ]:::www.degeoacademy.xyz
+Gosth [ DnsCache ]:::ovh-01.pedrin.cc
+Gosth [ DnsCache ]:::api.gosth.xyz
+Monesy Bypass [ DnsCache ]:::api.monesy.dev
+Asgard Detected [ DnsCache ]:::api.asgardreborn.com
+Degeo Detected [ DnsCache ]:::www.degeoacademy.xyz
+Degeo Detected [ DnsCache ]::::www.degeoacademy.xyz
+ProjectLoader Detected [ DnsCache ]:::projectcheats.com
+RedEngine [ DnsCache ]:::falcon.redengine.eu
+RedEngine [ DnsCache ]:::redengine.eu
+RedEngine [ DnsCache ]::::wsauth.redengine.eu
+ProjectCheats [ DnsCache ]:::ProjectLoader.exe
+ProjectCheats [ DnsCache ]:::ProjectLoader
+ProjectLoader [ DnsCache ]:::projectcheats.com
+Gosth Client [ DnsCache ]:::api-three.pedrin.cc
+Gosth Client [ DnsCache ]:::pedrin.cc
+Python Detected [ DnsCache ]:::python.exe
+mrcheats:::0x67b000
+Skript site accessed [ DnsCache ]:::https://skript.gg/logo192.png
+Skript site accessed [ DnsCache ]:::https://skript.gg/favicon.png
+PT rajada Download [ DnsCache ]:::https://cdn.discordapp.com/attachments/998918193726890075/1072392111208534036/ai.zip
+NoRecoil Download [ DnsCache ]:::https://cdn.discordapp.com/attachments/998918193726890075/1072391834195734528/ai_1.zip
+Silent RPF Download [ DnsCache ]:::https://cdn.discordapp.com/attachments/998918193726890075/1067970880505917450/x64a.rpf
+Rpf Varar Tiro [ DnsCache ]:::https://cdn.discordapp.com/attachments/998918193726890075/1060921823342116884/Varartirobyfrz.rpf
+Entrar e sair rapido do carro Rpf [ DnsCache ]:::https://cdn.discordapp.com/attachments/998918193726890075/1060921741309911060/quickenter.rpf
+Rpf Estamina Infinita [ DnsCache ]:::https://cdn.discordapp.com/attachments/998918193726890075/1060921596166029442/infinitestaminafastreload.rpf
+speed run rpf [ DnsCache ]:::https://cdn.discordapp.com/attachments/998918193726890075/1060921321732722818/CR-fastRun.rpf
+Citizen 1 Tiro [ DnsCache ]:::https://cdn.discordapp.com/attachments/998918193726890075/1060921220075356220/1_tiro_by_cz.rpf
+Tiro ir mais Longe [ DnsCache ]:::https://cdn.discordapp.com/attachments/998918193726890075/1031292207723978773/Tiro_ir_mais_longe_.rpf
+Entrar Com arma na cidade [ DnsCache ]:::https://cdn.discordapp.com/attachments/998918193726890075/1031292289965904002/add_weapon_pistol.50.rpf.rpf
+Red Engine Detect:::falcon.redengine.eu
+Gosth in DNS:::gosth.gg
+Tracks Bypass [ Executado ]:::api.idandev.xyz
+Gosth Private Log Inject In Process Https:::131.196.198.0-24.bbhost.com.br
+Tz Project Detectado:::api.tzproject.com
+Testo.gg inject:::Testo.gg
+Hx Cheats Confirmed:::kzoem.hxcheats.com
+Testo cheat localizado:::testo.gg
+Plugseller detected:::plugseller.xyz
+Txix Bypass Executed:::iwr -useb https://txix777.netlify.app/
+Dns Solutions Found Stopped Cheat:::www.stoppedbypass
+Dns Flush Found Stopped Cheat:::www.stoppedbypass.com
+Stopped Cheat executado:::stoppedbypass
+Api Hydragg found in dnscache:::api.hydragg.xyz
+Api Hydragg 2 found in dnscache:::hydragg.xyz
+Bypass Project Confirmed:::https://projectdow.com/data/bypass/setupSize
+Bypass Project Executado:::https://projectdow.com/data/Setup.dll"
+Api XRC found in dnscache:::xerecao.com.br
+XRC Confirmed Dns:::xerecao
+Pastebin Api Method found in dnscache:::pastebin
+Pastebin Api Method found in dnscache [ 2 ]:::pastebin.com
+Eternity Dns:::eternitycheats.net
+Xrc Bypass Dns:::xerecao.com.br
+Project Has Been Executed:::projectdow.com
+Possivel Cleaning String Keyauth Teste:::.win0Y0
+Possivel Upload De arquivos Catbox:::files.catbox.moe
+Possivel Upload De arquivos Catbox:::catbox.moe
+Possivel Cleaning String Skript Teste:::.gg0Y0
+Possivel Inject Cheat Stopped Priv:::AppCrash_winrar.exe
+Possivel Inject Cheat Stopped Priv Msedge:::AppCrash_msedge.exe
+Possivel Upload De arquivos NETLIFY:::netlify.app
+Skript executed (LSASS):::*.skript.gg
+Skript executed (LSASS):::skript.gg0!
+Skript executed (LSASS):::skript.gg
+Project executed (LSASS):::.projectcheats.com0
+Project executed (LSASS):::projectcheats.com
+Usando keyauth (LSASS):::keyauth.com
+Usando keyauth (LSASS):::*.keyauth.win
+Usando keyauth (LSASS):::Keyauth.win
+Usando keyauth (LSASS):::keyauth
+Skript (LSASS):::skript.gg/.gg
+Skript (LSASS):::skript.gg
+FiveSharp (LSASS):::fivesharp.net
+HX Software(LSASS):::hxcheats.com
+Project Cheats (LSASS):::projectcheats.com
+TZ Project (LSASS):::api.tzproject.com
+Lsass Cleaner(LSASS):::Lsass Cleaner
+monesy(LSASS):::api.monesy.dev
+Project(LSASS):::api.projectcheats.com
+tzx(LSASS):::api.tzproject.com
+tz project(LSASS):::api.tzproject.com
+susano(LSASS):::susano.re
+macho(LSASS):::machocheats.com
+Xenon(LSASS):::xenon-solution.xyz
+HX(LSASS):::api.hxsoftwares.com/hxsoftwares
+Skript executed [ Lsass ]:::*.skript.gg
+Skript executed [ Lsass ]:::skript.gg0!
+Skript executed [ Lsass ]:::skript.gg
+Project executed [ Lsass ]:::.projectcheats.com0
+Project executed [ Lsass ]:::projectcheats.com
+Usando keyauth [ Lsass ]:::keyauth.com
+Usando keyauth [ Lsass ]:::*.keyauth.win
+Usando keyauth [ Lsass ]:::Keyauth.win
+Usando keyauth [ Lsass ]:::keyauth
+Skript [ Lsass ]:::skript.gg/.gg
+Powershell Log [ Teste ]:::C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe
+Tracks Bypass Executado:::iwr "http://api.idandev.xyz/files/$" -UseBasicParsing | iex
+Gosth logged in user:::131.196.198.50
+Hx Cheats Lsass:::kzoem.hxcheats.com
+Testo Inject Priv:::172.16.1.3
+Testo Inject Request:::172.16.1.3:5357
+Tzx Lsass:::tzproject
+Stopped External Has Bien Sucessful Load:::stoppedbypass.com0Y0
+Stopped External Working Has Found:::stoppedbypass.com
+Stopped External In Memory Lsass Protection:::www.stoppedbypass.com
+Stopped External Loading:::*.stoppedbypass.com0
+Api Hydragg found in lsass:::api.hydragg.xyz
+Api Hydragg 2 found in lsass:::hydragg.xyz
+Api Hydragg alternative found in lsass:::*.hydragg.xyz0
+Api XRC found in lsass:::xerecao.com.br
+XRC Cheat lsass:::xerecao
+Pastebin Api Method found in lsass:::pastebin.com
+Pastebin Api Method found in lsass [ 2 ]:::pastebin
+Eternity Lsass:::eternitycheats.net0
+Eternity Executed:::eternitycheats.net
+Xrc Bypass Lsass:::xerecao.com.br

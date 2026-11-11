@@ -1,0 +1,199 @@
+Eulen (Explorer):::loader_prod.exe
+Eulen (Explorer):::loader.cfg
+Eulen (Explorer):::menyoLog.txt
+Monster (Explorer):::loader.vmp
+RedEngine(Explorer):::settings.cock // public.zip
+HIDER(Explorer):::visualsettings.bat
+clientname(Explorer):::efootball.exe
+defcon(Explorer):::dControl.exe
+Ghost(Explorer):::Launcher.exe
+Possible SpaceYX(Explorer):::rage-graphics-five.dll
+skript(Explorer):::USBDeview.exe
+skript(Explorer):::USBDeview.dll
+testo(Explorer):::blitz.exe
+testo(Explorer):::Blitz-2.1.7.exe
+Project(Explorer):::Public.zip
+Royal(Explorer):::RamonLoader.2.2.exe
+Redzone.gg(Explorer):::rz.gg.exe
+CFX Mafia(Explorer):::cfxmafia_loader.exe
+Sicario(Explorer):::ezilax.exe
+Atlantis bypass(Explorer):::EpicGamesOnline.exe
+bypass(Explorer):::vgtray.exe
+bypass(Explorer):::plutolauncher.exe
+bypass(Explorer):::ChromeCrashReporter.exe
+tdcheat(Explorer):::discord.exe
+tzx(Explorer):::svchost.exe
+tz(Explorer):::chrome.exe
+susano(Explorer):::iguanodon.exe
+keyser(Explorer):::loader.exe / g9xtxgvds3eqh.dll
+Xine(Explorer):::NordVPNTM.exe
+Macho(Explorer):::CVKj4.exe
+Xenon(Explorer):::Loader.exe
+HX(Explorer):::winword.exe
+getality(Explorer):::1739654158007.exe
+stopped external(Explorer):::MSIAfterBurner64.exe
+kronos(Explorer):::Gaia_4.0_updated.exe
+luckyware(Explorer):::luckywarewtf.exe
+ninhtware(Explorer):::EWPjK2O.exe
+project cheat(Explorer):::projectLoader.exe
+szophook(Explorer):::loader.exe / setup.exe
+ciapak(Explorer):::Ciapak.exe
+hammafia(Explorer):::zpo.exe
+fivemfix(Explorer):::core.exe
+celestial(Explorer):::riot.exe
+melancholy(Explorer):::loader.exe
+ovproject(Explorer):::DZ1V5GC_loader.exe
+cfxmafia(Explorer):::cfxmafia_loader.exe
+sicario(Explorer):::negro.exe
+Possivel X64a (Explorer):::x64a.rpf
+Imdisk Detected (Explorer):::imdisk0
+Imgui.ini (Explorer):::imgui.ini
+Bullet Damage  (Explorer):::importopti.py
+RPF Spawn Arma (Explorer):::ZC-loadout
+Monster Menu (Explorer):::loader.vmp
+RedEngine (Explorer):::settings.cock
+Monesy Bypass (Explorer):::Boot.sdi
+Monesy Bypass (Explorer):::appmgmts.exe
+Asgard (Explorer):::java64.dll
+Asgard (Explorer):::gdx-freetype64.dll
+Asgard (Explorer):::lwjgl.dll
+Asgard (Explorer):::hsperfdata
+Asgard (Explorer):::IMGUI
+Asgard (Explorer):::.dll.x
+Ez Bypass (Explorer):::FXSEXT.exe
+Gosth CFG (Explorer):::abc.abc
+WinDbg (Explorer):::windbg
+PsExec (Explorer):::PsExec.exe
+ProcDump (Explorer):::procdump.exe
+Osfmount Detected (Explorer):::Osfmount
+Susano Detected (Explorer):::cfg.latest
+Susano Detected (Explorer):::favorites.cfg
+Susano Detected (Explorer):::CZltWMtLL5xBgZ2M
+Spectre Bypass (Explorer):::IMJJPUEX.EXE
+Spectre Bypass (Explorer):::wvpci.exe
+BleachBit (Explorer):::bleachbit.exe
+Purity Detected (Explorer):::purity.exe
+R-Wipe (Explorer):::RWClean.exe
+Bypass Stoppados (Explorer):::Jsvchost.exe
+Possivel Gosth (teste)(Explorer):::AMDE34B.DAT
+Monesy Bypass(Explorer):::appmgts.exe
+Monesy Bypass(Explorer):::AppCrash_appmgmts.exe
+ImGui.ini Found:::imgui.ini
+Monesy Bypass:::Boot.sdi
+Modificao em Kernel-PnP:::Kernel-PnP
+Modificacao [x64a]:::x64a.rpf
+Windows Desativado [ Explorer ]:::dControl.exe
+Windows Desativado [ Explorer ]:::Defender Control
+RedEngine Settings:::settings.cock
+ProjectCheats:::ProjectLoader.exe
+ProjectCheats:::ProjectLoader
+ProjectLoader:::ProjectLoader
+ProjectLoader:::ProjectLoader.zip
+ProjectLoader:::ProjectLoader.exe
+Skript (explorer):::loader.html.exe
+Degeo [ Dll Inject ]:::fivem-premium.dll
+Project Config [ Load Component ]:::Component.dll
+Project Config [ Load Pc5m ]:::pc5m.ini
+Project Config [ Load P5m ]:::p5m.ini
+Python Instalado [3.11]:::Python 3.11
+Monesy Bypass Detectado [SDI]:::Boot.sdi
+Bypass Confirmed [ PowerShell ]:::C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe
+Red Engine [ Public.zip ]:::Public.zip
+Provavel Red Engine [ txt ]:::INSTRUCTIONS.txt
+Possivel limpeza de logs [ Revo ]:::Revo Uninstaller
+Possivel Monesy Bypass [ 5 Method ]:::C:/WINDOWS/system32/WindowsPowerShell/v1.0/PowerShell.exe
+Confirmed Defender [ Desativado ]:::condef.rar
+Limpeza de Logs [ CCleaner ]:::CCleaner
+Skript [ Load Modules ]:::sdmqhimG
+Loader.vmp.exe [ Memory ]:::Loader.vmp.exe
+Skript [ Instance ]:::USBDeview.exe
+Skript [ Dowload ]:::usbdeview-x64
+Skript [ Dll Load ]:::USBDeview.dll
+Project in Explorer [ Att Antiga ]:::ProjectLoader.exe
+Project in Explorer [ Att Antiga ]:::ProjectLoader.zip
+[ LAIRA ].Lua Suspect [ 2 ]:::LAIRA.lua
+[ FELIPE_MENU_V100_14 ].Lua Suspect [ 5 ]:::FELIPE_MENU_V100_14.lua
+[ FelipeMenu_ATUALIZADO ].Lua Suspect [ 6 ]:::FelipeMenu_ATUALIZADO.lua
+[ Felipe_MenuV4_1_1 ].Lua Suspect [ 7 ]:::Felipe_MenuV4_1_1.lua
+[ magnattamenuATT ].Lua Suspect [ 9 ]:::magnattamenuATT.lua
+[ MENU_MAGNATA_1 ].Lua Suspect [ 12 ]:::MENU_MAGNATA_1.lua
+[ avelinoMenu ].Lua Suspect [ 13 ]:::avelinoMenu.lua
+[ avelinoMenu_1 ].Lua Suspect [ 14 ]:::avelinoMenu_1.lua
+[ Avelino_Menu ].Lua Suspect [ 15 ]:::Avelino_Menu.lua
+Stopped Bypass [ Confirmado ]:::J:\svchost.exe
+Generic Bypass [CMD]:::C:/WINDOWS/system32/cmd.exe
+Gosth [ Crashing ] 01:::AppCrash_notepad.exe
+New Log [ Crashing ]:::crash_dump.dmp
+Susano Inject:::cfg.latest
+Susano Loading:::favorites.cfg
+Susano String:::CZltWMtLL5xBgZ2M
+Using A:::/A:\\
+Using B:::/B:\\
+Using C:::/C:\\
+Using D:::/D:\\
+Using E:::/E:\\
+Using F:::/F:\\
+Using G:::/G:\\
+Using H:::/H:\\
+Using I:::/I:\\
+Using J:::/J:\\
+Using K:::/K:\\
+Using L:::/L:\\
+Using M:::/M:\\
+Using N:::/N:\\
+Using O:::/O:\\
+Using P:::/P:\\
+Using Q:::/Q:\\
+Using R:::/R:\\
+Using S:::/S:\\
+Using T:::/T:\\
+Using U:::/U:\\
+Using V:::/V:\\
+Using W:::/W:\\
+Using X:::/X:\\
+Using Y:::/Y:\\
+Using Z:::/Z:\\
+AnyDesk ja utilizado:::AnyDesk
+rage.rpf:::rage.rpf
+Project Indexing:::RESetup.exe
+Gosth.gg:::gosth.gg
+Generic Cheat [ USBdeview ]:::usbdeview-x64.zip
+Track Bypass [ Executado Teste ]:::Ac:\windows\microsoft.net\framework64\v4.0.30319\comsvcconfiig.exe
+GGzera Menu:::ggzera_menu
+Testing Log Notepad:::\??\C:\WINDOWS\system32\notepad.exe
+Cmd recem executado:::??\\C:\\Windows\\system32\\cmd.exe
+Cmd recem excluido:::Excluded,C:\\Windows\\system32\\cmd.exe,SFC protected
+TzProject:::TZ.zip
+Monesy Bypass [SR]:::SnippingTool.dll
+Monesy Bypass [DLL]:::calc.dll
+Monesy Bypass [D01]:::mspaint.dll
+Monesy Bypass [D02R]:::dvdplay.dll
+NO RECOIL by;italo22.rpf:::NO RECOIL by;italo22.rpf
+EXECUTOR LUA:::EXECUTOR.LUA
+tiro varrar parede.rpf:::tiro varrar parede.rpf
+recarregar rapido + folego ilimitado.rpf:::recarregar rapido + folego ilimitado.rpf
+entrar no carro rapido.rpf:::entrar no carro rapido.rpf
+carro mais rapido.rpf:::carro mais rapido.rpf
+Testing Inject [ Possible ]:::--process-name
+Auth Utilizada:::keyauth
+hwid.exe:::hwid.exe
+Degeo Loading:::background.png
+Degeo Index:::icon-one.svg
+Degeo Executed:::icon-for.svg
+Degeo Recem Executado:::icon-play.svg
+Degeo Encontrado:::icon-three.svg
+Degeo Localizado:::icon-two.svg
+Degeo .svg:::info-icon.svg
+Degeo Logo:::logo-green.svg
+Monesy Detected .Dev:::monesy.dev
+FiveSharp Cheat:::FSUpdate.zip
+Stopped Bypass [ Tool ]:::toolswindows.exe
+Taskmgr recem executado:::C:/WINDOWS/system32/taskmgr.exe
+Susano Cheat:::C:\Windows\System32\frahu.dll
+Royal Menu Explorer:::royalmenu.rar
+Tz Project Detectado:::TZ.zip
+Rastros do Testo Generic Provavel:::electrum-4.3.4-portable.dll
+Rastros do Testo .dll Provavel:::Install VALORANT.dll
+Rastros do Testo Provavel Localizado:::ReShade_Setup_5.8.0.dll
+Degeo Loading Front End:::404.html
+Hydragg found in explorer:::visior.exe

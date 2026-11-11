@@ -1,0 +1,4 @@
+System Informer "Suspect":::"C:\Program Files\SystemInformer\SystemInformer.exe"
+Notepad "Suspect":::"C:\WINDOWS\system32\notepad.exe"
+Powershell "Suspect":::"C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+Tz Project Detectado:::TZ.zip

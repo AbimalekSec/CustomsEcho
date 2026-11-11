@@ -1,0 +1,47 @@
+imdisk detectado[ EventLog ]:::\ImDisk0
+Gosth Priv #1[ EventLog ]:::AppCrash_notepad.exe
+Possivel Stopped Bypass[ EventLog ]:::AppCrash_Telegram.exe
+Cocaina Project Detected[ EventLog ]:::Cocaina Project.exe
+ProjectLoader Detected[ EventLog ]:::ProjectLoader
+Monesy Bypass [ Eventlog ]:::api.monesy.dev
+Notepad Crashing[ EventLog ]:::C:\Windows\system32\notepad.exe
+Notepad EventLog[ EventLog ]:::notepad.exe
+Stopped Bypass [ Executed ][ EventLog ]:::C:\Windows\system32\rstrui.exe
+Bypass [ EventLog ]:::rstrui.exe
+Windows Desativado [ EventLog ]:::dControl.exe
+Generic Cheat [ dependencies ][ EventLog ]:::mhyprot.sys
+Degeo Dll[ EventLog ]:::fivem-premium.dll
+Gosth Priv #1:::AppCrash_notepad.exe
+ProjectLoader Detected:::ProjectLoader
+Notepad Crashing:::C:\Windows\system32\notepad.exe
+Degeo Dll:::fivem-premium.dll
+https://cdn.gosth.ltd/launcher.exe:::https://cdn.gosth.ltd/launcher.exe
+Suspect Crashing:::AppCrash_cmd.exe
+Verificar Defender:::HKLM\SOFTWARE\Microsoft\Windows Defender\Exclusions\TemporaryPaths
+Tracks Of Bypass [ EL ]:::idandev.xyz
+FiveSharp Cheat:::FS Update.exe
+Project EventLog:::Mhypropt.sys
+Gosth Crash:::0x65a7595b
+Iwr Metodo Bypass PowerShell:::Executar um Comando Remoto
+Iwr Metodo Bypass PowerShell:::Criando texto Scriptblock
+Protection provided against the cloud is disabled:::HKLM\SOFTWARE\Microsoft\Windows Defender\SpyNet\SpyNetReporting = 0x0
+Tamper protection is disabled:::HKLM\SOFTWARE\Microsoft\Windows Defender\Features\TamperProtection = 0x4
+Stopped bypass event log traces found:::Toolswindows.exe
+Windows Defender [ C Exclusion ]:::HKLM\SOFTWARE\Microsoft\Windows Defender\Exclusions\Paths\C:\ = 0x0
+Windows Defender Antivirus is Disable:::A verificacao de malware e outros softwares possivelmente indesejados da Protecao em Tempo Real Microsoft Defender Antivirus foi desabilitada.
+Powershell Suspect Comand:::Executar um Comando Remoto
+Powershell Suspect Comand:::Criando texto Scriptblock
+Defender Control Snoozed:::SECURITY_PRODUCT_STATE_SNOOZED
+Gosth Private Log Inject In Process Https:::131.196.198.0-24.bbhost.com.br
+Tz Project Detectado:::api.tzproject.com
+Tz Project Detectado:::TZ.zip
+Rastros do Testo Generic Provavel:::electrum-4.3.4-portable.dll
+Rastros do Testo .dll Provavel:::Install VALORANT.dll
+Rastros do Testo Provavel Localizado:::ReShade_Setup_5.8.0.dll
+Degeo Loading Front End:::404.html
+Txix Bypass Executed:::iwr -useb https://txix777.netlify.app/
+Bypass Project Confirmed:::https://projectdow.com/data/bypass/setupSize
+Bypass Project Executado:::https://projectdow.com/data/Setup.dll"
+Plug Bypass:::plugseller.xyz
+Project Has Been Executed:::projectdow.com
+Possivel Cleaning String Keyauth Teste:::.win0Y0
